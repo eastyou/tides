@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tides"
+version = "0.1.0"
+description = "潮汐教学简化模型：月相、潮汐类型、潮时推算与练习纸生成"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "eastyou" }]
+keywords = ["python", "education", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Natural Language :: Chinese (Simplified)",
+]
+
+[project.scripts]
+tides = "tides.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/eastyou/tides"
+Source = "https://github.com/eastyou/tides"
+
+[tool.setuptools]
+packages = ["tides"]
